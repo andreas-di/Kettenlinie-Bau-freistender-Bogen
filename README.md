@@ -18,3 +18,11 @@ Die Python Datei (Kettenlinie.py) erzeugt die für den Druck benötigten stl-Dat
 Ein Jupyter-Notebook mit dem Python Code und weiterer Programm Dokumentation finden Sie [hier](https://andreas-di.github.io/jupyter/lab/index.html?path=Kettenlinie.ipynb).
 
 Die stl-Dateien sind fertig druckbar, für einen Bogen der Länge 68cm, der Breite 30cm (am Boden). Insgesamt besteht die hier beschriebene Bogen aus 17 Klötzen, die jeweils ca. 4cm lang sind und einen Querschnitt von 2cmx2cm haben.
+
+
+# Weiterführende Arbeit: Variationsrechnung - Statische Optimierungsprobleme am Beispiel der Kettenlinie
+
+Eine weiterführende Arbeit widmet sich der Herleitung der Kettenlinie anhand zweier unterschiedlicher Ansätze.
+Dabei wird die Kettenlinie sowohl mithilfe der Variationsrechnung als auch unter Anwendung des Euler-Lagrange-Formalismus hergeleitet.
+
+Die vollständige Arbeit findet man unter [Variationsrechnung-Statische-Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf](Variationsrechnung-Statische-Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf).
