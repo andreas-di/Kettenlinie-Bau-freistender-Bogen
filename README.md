@@ -25,4 +25,4 @@ Die stl-Dateien sind fertig druckbar, für einen Bogen der Länge 68cm, der Brei
 Eine weiterführende Arbeit widmet sich der Herleitung der Kettenlinie anhand zweier unterschiedlicher Ansätze.
 Dabei wird die Kettenlinie sowohl mithilfe der Variationsrechnung als auch unter Anwendung des Euler-Lagrange-Formalismus hergeleitet.
 
-Die vollständige Arbeit findet man unter [Variationsrechnung-Statische Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf](Variationsrechnung-Statische Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf).
+Die vollständige Arbeit findet man unter [Variationsrechnung-Statische-Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf](Variationsrechnung-Statische-Optimierungsprobleme-am-Beispiel-der-Kettenlinie.pdf).
